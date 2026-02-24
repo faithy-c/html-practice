@@ -1,0 +1,33 @@
+.about-me{
+    background-color: White;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 15px;
+    border-radius: 15px;
+    font-size: 16px;
+    border: 5px solid rgb(38, 228, 235);
+    margin: 0;
+    outline-style: groove;
+    text-align: left;
+
+
+}
+h2{
+    color: rgb(27, 156, 216);
+    text-align: center;
+}
+body{
+    background-color: white;
+
+}
+.skills{
+    padding: 15px;
+    border-radius: 15px;
+    text-align: justify;
+    font-size: 16px;
+    border: 5px solid rgb(38, 228, 235);
+    margin: 0;
+    background-attachment: white;
+    outline-style: groove;
+    
+}
